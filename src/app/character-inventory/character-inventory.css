@@ -1,0 +1,65 @@
+.inventory-wrapper {
+  padding: 26px 50px;
+  color: var(--colorSec);
+  font-size: var(--fontSizeSec);
+}
+
+.inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.inventory-table th,
+.inventory-table td {
+  padding: 10px 12px;
+  border-bottom: var(--layoutBorder);
+  vertical-align: top;
+}
+
+.inventory-table th {
+  font-weight: normal;
+}
+
+.inventory-table td {
+  overflow-wrap: anywhere;
+}
+
+.inventory-table .number {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.group-heading th {
+  background-color: var(--headerButtonsBg);
+  font-size: var(--fontSize);
+}
+
+.item-actions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.control {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--colorMainTransparent);
+  border-radius: 0;
+  color: var(--colorSec);
+  background-color: var(--headerButtonsBg);
+  cursor: pointer;
+}
+
+.control:hover:not(:disabled) {
+  border-color: var(--colorSec);
+}
+
+.control:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.add-control {
+  margin-top: 16px;
+}

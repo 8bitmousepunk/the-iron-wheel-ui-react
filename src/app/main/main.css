@@ -1,0 +1,84 @@
+.main-wrapper {
+  display: block;
+  height: 100%;
+}
+
+.main-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.main-wrapper .header-wrapper {
+  width: 100%;
+  position: relative;
+  border-bottom: 1px solid var(--layoutBorderColor);
+}
+
+.main-wrapper .theme-button {
+  position: absolute;
+  top: calc(50% - 24px);
+  right: 29px;
+}
+
+.main-wrapper .characters-list {
+  list-style-type: none;
+  padding: 16px 0;
+  margin: auto;
+  display: flex;
+  gap: 64px;
+  align-items: center;
+}
+
+.main-wrapper .character-item {
+  width: 262px;
+}
+
+.main-wrapper .character-item a {
+  text-decoration: none;
+}
+
+.main-wrapper .character-image {
+  border: 1px solid var(--colorMain);
+  transition: background-color 0.1s linear;
+}
+
+.main-wrapper .character-image img {
+  width: 100%;
+  transform: translate(-16px, -16px);
+}
+
+.main-wrapper .character-image:hover {
+  background: linear-gradient(transparent, var(--colorMain));
+}
+
+.main-wrapper .character-info {
+  font-size: 24px;
+}
+
+.main-wrapper .character-name {
+  padding: 17px 0;
+  margin: 31px 0 17px;
+  border-top: 1px solid var(--colorMain);
+  border-bottom: 1px solid var(--colorMain);
+  color: var(--colorSec);
+}
+
+.main-wrapper .character-name span {
+  display: inline-block;
+  width: 160px;
+}
+
+.main-wrapper .character-info {
+  text-decoration: none;
+  text-align: center;
+}
+
+.main-wrapper .roster-status {
+  margin: auto;
+  text-align: center;
+}
+
+.main-wrapper .character-image:has(img[hidden]) {
+  display: none;
+}

@@ -1,0 +1,97 @@
+.login-wrapper {
+  display: block;
+  height: 100%;
+}
+
+.login-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.login-wrapper .header-wrapper {
+  width: 100%;
+  border-bottom: 1px solid var(--layoutBorderColor);
+}
+
+.login-wrapper .form-wrapper {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-wrapper .login-header {
+  margin: 0;
+  font-size: 36px;
+}
+
+.login-wrapper .form-submit {
+  display: inline-block;
+  width: 480px;
+  margin: 0 auto;
+  padding: 2px;
+  background-color: var(--inputSubmitBg);
+  background-clip: content-box;
+  color: var(--colorBtn);
+  text-align: center;
+  font-size: 36px;
+  line-height: 66px;
+  border: 1px solid var(--colorMainTransparent);
+  outline: 1px;
+  cursor: pointer;
+  transition: background-color 0.1s linear;
+}
+
+.login-wrapper .form-submit:hover {
+  background-color: var(--inputSubmitBgHovered);
+}
+
+.login-wrapper .form-submit:active {
+  background-color: var(--inputSubmitBgPressed);
+}
+
+.login-wrapper .form-control:first-of-type {
+  margin-top: 60px;
+}
+
+.login-wrapper .form-control:last-of-type {
+  margin-bottom: 9px;
+}
+
+.login-wrapper .login-form.error .form-control {
+  border: 1px solid var(--colorError);
+}
+
+.login-wrapper .error-container {
+  height: 60px;
+}
+
+.login-wrapper .error-message {
+  color: var(--colorError);
+  font-size: var(--fontSizeSec);
+  text-align: center;
+}
+
+.login-wrapper .form-control {
+  margin: 20px 0;
+  position: relative;
+}
+
+.login-wrapper .form-control input {
+  display: block;
+  width: 480px;
+  padding: 25px 27px;
+
+  color: var(--colorSec);
+  background-color: var(--inputControlBg);
+  box-shadow: none;
+  border: none;
+}
+
+.login-wrapper .show-password {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+}
+.login-wrapper .show-password { background: transparent; border: 0; cursor: pointer; }

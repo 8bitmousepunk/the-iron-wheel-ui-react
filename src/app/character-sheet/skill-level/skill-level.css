@@ -1,0 +1,33 @@
+.skil-level-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.skil-level-wrapper .title {
+  font-size: var(--fontSizeSec);
+}
+
+.skil-level-wrapper .level {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: auto;
+}
+
+.skil-level-wrapper .point {
+  width: 20px;
+  height: 20px;
+}
+
+.skil-level-wrapper .point.editable {
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.skil-level-wrapper .point.editable:hover {
+  transform: scale(1.2);
+}
+
+.skil-level-wrapper .point.editable:active {
+  transform: scale(0.9);
+}

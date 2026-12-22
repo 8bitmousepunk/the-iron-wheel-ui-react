@@ -1,0 +1,26 @@
+
+.theme-toggle {
+  width: 120px;
+  height: 48px;
+
+  cursor: pointer;
+  border: 0 none;
+  background: var(--headerButtonsBg);
+  border: 1px solid var(--colorMainTransparent);
+
+  transition: transform 0.1s ease;
+
+  display: flex;
+}
+
+.theme-toggle .icon {
+  margin: auto;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.05);
+}
+
+.theme-toggle:active {
+  transform: scale(0.9);
+}

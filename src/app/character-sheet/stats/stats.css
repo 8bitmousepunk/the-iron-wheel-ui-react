@@ -1,0 +1,31 @@
+.stats-wrapper .label {
+  text-align: center;
+  font-size: var(--fontSize);
+  color: var(--colorSec);
+}
+
+.stats-wrapper .value {
+  margin: 10px 0 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+}
+
+.stats-wrapper .value-icon {
+  width: 20px;
+  height: 20px;
+
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.stats-wrapper .value-icon:hover {
+  transform: scale(1.2);
+  transform-origin: center;
+}
+
+.stats-wrapper .value-icon:active {
+  transform: scale(0.9);
+}
+

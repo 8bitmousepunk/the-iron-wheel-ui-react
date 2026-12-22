@@ -1,0 +1,90 @@
+.stats-additional-wrapper {
+  padding: 48px 12px 0;
+}
+
+.stats-additional-wrapper .stats-list {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.stats-additional-wrapper .stats-item {
+  display: flex;
+  gap: 5px;
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.stats-additional-wrapper .stats-item .label {
+  flex: 1;
+}
+
+.stats-additional-wrapper .stats-item .value {
+  flex: 1;
+}
+
+.stats-additional-wrapper .beats {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+
+.stats-additional-wrapper .beat-icon {
+  cursor: pointer;
+  transition: transform 0.1s ease;
+  height: 20px;
+}
+
+.stats-additional-wrapper .beat-icon:hover {
+  transform: scale(1.2);
+}
+
+.stats-additional-wrapper .beat-icon:active {
+  transform: scale(0.9);
+}
+
+.stats-additional-wrapper .raise {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translate(-10px, -50%);
+
+  border: 0 none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.stats-additional-wrapper .value {
+  font-size: var(--fontSizeSec);
+  color: var(--colorSec);
+}
+
+.stats-additional-wrapper .value-armor {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.stats-additional-wrapper .armor {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stats-additional-wrapper .armor-icon {
+  height: 22px;
+}
+
+.stats-additional-wrapper .armor-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5px;
+}
+
+.stats-additional-wrapper .armor-control {
+  cursor: pointer;
+}
+
+.stats-additional-wrapper .armor-value {
+  font-family: monospace;
+}

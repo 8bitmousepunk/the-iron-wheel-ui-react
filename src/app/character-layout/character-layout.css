@@ -1,0 +1,158 @@
+.character-sheet-wrapper {
+  --layoutBorder: 1px solid var(--layoutBorderColor);
+}
+
+.character-sheet-wrapper {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 66px 1fr;
+  grid-template-areas:
+    "header navigation"
+    "info sheet";
+}
+
+.character-sheet-wrapper .header {
+  grid-area: header;
+  border-bottom: var(--layoutBorder);
+  border-right: var(--layoutBorder);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.character-sheet-wrapper .header-content {
+  width: 330px;
+  margin-right: 58px;
+}
+
+.character-sheet-wrapper .navigation {
+  grid-area: navigation;
+  border-bottom: var(--layoutBorder);
+  border-left: var(--layoutBorder);
+  font-size: var(--fontSize);
+}
+
+.character-sheet-wrapper .navigation-section {
+  padding-right: 1rem;
+  gap: 1rem;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.character-sheet-wrapper .info {
+  grid-area: info;
+  border-top: var(--layoutBorder);
+  border-right: var(--layoutBorder);
+  padding: 41px 58px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.character-sheet-wrapper .sheet {
+  grid-area: sheet;
+  border-top: var(--layoutBorder);
+  border-left: var(--layoutBorder);
+
+  overflow: auto;
+}
+
+/* Navigation section */
+.character-sheet-wrapper .navigation-items {
+  padding: 0;
+  margin: 0 1rem;
+  flex-wrap: wrap;
+  align-content: center;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem 1rem;
+  list-style-type: none;
+}
+
+.character-sheet-wrapper .navigation-item a {
+  text-decoration: none;
+  color: var(--colorMain);
+}
+
+.character-sheet-wrapper .navigation-item a:visited {
+  color: inherit;
+}
+
+.character-sheet-wrapper .navigation-item a.active {
+  color: var(--colorSec);
+}
+
+.character-sheet-wrapper .navigation .controls {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.character-sheet-wrapper .navigation .control {
+  min-height: 48px;
+  padding: 0 0.75rem;
+  color: var(--colorMain);
+  white-space: nowrap;
+  background: var(--headerButtonsBg);
+  border-radius: 0;
+  border: 1px solid var(--colorMainTransparent);
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.character-sheet-wrapper .navigation .control:hover {
+  transform: scale(1.05);
+}
+
+.character-sheet-wrapper .navigation .control:active {
+  transform: scale(0.9);
+}
+
+/* Info section */
+.character-sheet-wrapper .info-section {
+  width: 300px;
+}
+
+.character-sheet-wrapper .character-image {
+  border: 1px solid var(--colorMain);
+}
+
+.character-sheet-wrapper .character-image img {
+  width: 100%;
+  transform: translate(-16px, -16px);
+}
+
+.character-sheet-wrapper .character-name {
+  margin: 15px 0 13px;
+  font-size: 48px;
+  line-height: 1;
+  color: var(--colorSec);
+  font-family: var(--fontLight);
+}
+
+.character-sheet-wrapper .character-age {
+  color: var(--colorSec);
+  font-size: var(--fontSizeSec);
+  margin: 13px 0 22px;
+}
+
+.character-sheet-wrapper .info-table {
+  font-size: var(--fontSizeSec);
+  line-height: 1.5;
+}
+
+.character-sheet-wrapper .info-table-label {
+  min-width: 120px;
+}
+
+.character-sheet-wrapper .info-table-value {
+  color: var(--colorSec);
+}
+
+/* character sheet section */
+.character-sheet-wrapper .loader {
+  margin: 20px 30px;
+}
+

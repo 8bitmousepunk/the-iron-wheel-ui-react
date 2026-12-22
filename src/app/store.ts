@@ -1,0 +1,13 @@
+import { configureStore } from '@reduxjs/toolkit';
+import { useDispatch, useSelector } from 'react-redux';
+import auth from './auth/auth.slice';
+import theme from './theme/theme.slice';
+import roster from './characters/roster.slice';
+import visit from './character-layout/character-visit.slice';
+export const createAppStore = () => configureStore({ reducer: { auth, theme, roster, visit } });
+export const store = createAppStore();
+export type AppStore = ReturnType<typeof createAppStore>;
+export type RootState = ReturnType<AppStore['getState']>;
+export type AppDispatch = AppStore['dispatch'];
+export const useAppDispatch = useDispatch.withTypes<AppDispatch>();
+export const useAppSelector = useSelector.withTypes<RootState>();

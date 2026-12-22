@@ -1,0 +1,9 @@
+.brand-header {
+  font-family: var(--fontMedium);
+  height: var(--headerHeight);
+  display: flex;
+}
+
+.header-icon {
+  margin: auto;
+}
